@@ -49,7 +49,7 @@ From any server page you can jump to another server. The list shows each server'
 One small agent, set up from **Admin › Player list** in a click, asks every game server who is online.
 You pick the game once per egg and can override it per server.
 
-![Player list]({{ '/assets/screenshots/09-player-list-admin.png' | relative_url }})
+![Player list before setup]({{ '/assets/screenshots/09-player-list-setup.png' | relative_url }})
 
 ![Egg player list]({{ '/assets/screenshots/10-egg-player-list.png' | relative_url }})
 
