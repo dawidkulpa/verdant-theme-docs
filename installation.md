@@ -16,7 +16,7 @@ The player list is part of the same package, not a separate extension. It can be
 
 ## Requirements
 
-- Pterodactyl Panel **2.0** (tested on 2.0.0-beta.2). Panel 1.x is not supported.
+- Pterodactyl Panel **2.0** (tested on 2.0.0-beta.3). Panel 1.x is not supported.
 - Shell access to the panel, to run `php artisan`. With the official Docker image, run the commands inside the panel
   container, for example `docker compose exec panel php artisan …`.
 - The panel's `extensions` directory must be writable by the user that runs the commands.
