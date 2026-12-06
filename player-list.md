@@ -17,10 +17,10 @@ game servers  <--- GameDig queries ---  agent (a Pterodactyl server)  --- HTTPS 
                          browsers read the panel's cached results  <--------------------+
 ```
 
-- The **agent** is a small Node.js program that runs as an ordinary Pterodactyl server, created from the
+- The agent is a small Node.js program that runs as an ordinary Pterodactyl server, created from the
   theme's own egg. Every round it asks the panel which servers to query, queries them, and sends the
   results back. It opens no port; it only connects out to the panel and to the game servers.
-- The **panel** keeps the latest result per server in its cache. Browsers read that cache, so opening a
+- The panel keeps the latest result per server in its cache. Browsers read that cache, so opening a
   console or the dashboard never queries a game. Results older than three rounds are shown as stale.
 - Only administrators configure it. Server owners see the results, never the settings.
 - It can be turned off as a whole in the theme's settings: see [Turning it off](#turning-it-off).
@@ -43,7 +43,7 @@ game servers  <--- GameDig queries ---  agent (a Pterodactyl server)  --- HTTPS 
    - **Admin > Servers > (server) > Player list**: keep the egg's setting, choose another game, or
      "Don't show players" for that server.
 
-Changes apply from the agent's next round. The query interval (10–600 s, default 30 s) is on
+Changes apply from the agent's next round. The query interval (10 to 600 s, default 30 s) is on
 Admin > Player list.
 
 ### Query port
@@ -109,8 +109,8 @@ shows depends on the game:
 the expected checksum. The agent server's console has the install log. Fix the network, then click Reinstall.
 
 **A game shows "No answer"**: query it from the node with the same game id and port, for example
-`npx gamedig --type counterstrike2 192.0.2.10:27015`. If that fails too, the port or the game's query
-setting is wrong, not the panel.
+`npx gamedig --type counterstrike2 192.0.2.10:27015`. If that fails too, the problem is the port or the
+game's query setting.
 
 ## Security
 

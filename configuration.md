@@ -23,7 +23,7 @@ every user on their next page load.
 | Accepts | A hex colour (`#3b82f6`) from the picker or typed, or an `oklch()` colour |
 | Affects | Buttons, links, the navigation highlight, focus rings, charts, the terminal cursor, the selection colour and the leaf mark |
 
-Verdant keeps your colour's **hue** and uses its saturation as a ceiling, but sets the lightness of every shade
+Verdant keeps your colour's hue and uses its saturation as a ceiling, but sets the lightness of every shade
 itself, separately for dark and light. So the colour on screen is a shade of yours, chosen to keep text readable in
 both schemes; a very pale or greyish colour gives a muted palette. Clear the field and save to go back to green.
 Colours with a meaning do not change: "Running" and other success states stay green, warnings amber, errors red,
