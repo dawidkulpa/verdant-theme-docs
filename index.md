@@ -34,8 +34,7 @@ Every screen comes in both schemes. Each user switches with the button in the to
 
 ### Dashboard
 
-A card per server with its state, address (click to copy), CPU, memory, disk and players. Cards
-reflow to the width of the window. Admins can show other users' servers.
+Every server card shows how many players are online, from the built-in player list.
 
 ![Dashboard]({{ '/assets/screenshots/03-dashboard.png' | relative_url }})
 
@@ -44,19 +43,6 @@ reflow to the width of the window. Admins can show other users' servers.
 From any server page you can jump to another server. The list shows each server's state or players.
 
 ![Server switcher]({{ '/assets/screenshots/05-switcher.png' | relative_url }})
-
-### Admin overview
-
-A tile per admin section with its count.
-
-![Admin overview]({{ '/assets/screenshots/07-admin-overview.png' | relative_url }})
-
-### Node details
-
-A node's About tab shows its status, allocated memory and disk against the node limit and its
-overallocation ceiling, and the Wings version and system.
-
-![Node details]({{ '/assets/screenshots/08-node.png' | relative_url }})
 
 ### Player list
 

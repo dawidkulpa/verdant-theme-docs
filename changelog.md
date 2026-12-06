@@ -5,9 +5,15 @@ nav_order: 6
 
 # Changelog
 
-## 0.5.1 (2026-11-15)
+## 0.5.2 (2026-12-06)
 
 First public release.
+
+- **Phones.** The panel's work surface now reaches the bottom of the screen on every page, as on larger screens.
+  On the console the terminal takes the free height, with its command line at the bottom edge and the resource
+  strip and the footer below it.
+
+## 0.5.1 (2026-11-15)
 
 - **Logo URL.** New theme setting: the https address of a logo hosted anywhere, used instead of an uploaded one.
   It needs no Docker volume.
