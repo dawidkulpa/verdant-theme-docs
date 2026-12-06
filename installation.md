@@ -34,13 +34,11 @@ Nothing changes on Wings or on your game servers. Verdant works with any egg.
 
 ## Install
 
-1. Get the package. Copy the install command from the extension's page or **Your purchases** on
-   [pterodactyl.io](https://pterodactyl.io/marketplace) (its link works for 15 minutes), or download the
-   `.pteroext` file from BuiltByBit and copy it to the panel host.
+1. Download the `.pteroext` file from BuiltByBit and copy it to the panel host.
 2. In the panel directory:
 
    ```sh
-   php artisan p:extension:install "<link or path to the .pteroext>" --enable
+   php artisan p:extension:install "<path to the .pteroext>" --enable
    ```
 
    It prints `Installed Verdant (verdant) v<version> - enabled.`
@@ -63,7 +61,7 @@ Nothing changes on Wings or on your game servers. Verdant works with any egg.
 Install the new package over the old one:
 
 ```sh
-php artisan p:extension:install "<link or path to the .pteroext>" --enable --replace
+php artisan p:extension:install "<path to the .pteroext>" --enable --replace
 ```
 
 The theme stays active. Theme settings, the player list agent, its token and every egg and server game setting are
